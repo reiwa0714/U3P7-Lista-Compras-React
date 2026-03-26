@@ -1,0 +1,23 @@
+/* Sombra del navbar que vimos en el Layout de carrito3 */
+.box-shadow {
+    box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+/* Espaciado para que el contenido no pegue al footer */
+body {
+    margin-bottom: 60px;
+    background-color: #f8f9fa; /* Un gris muy clarito como en .NET */
+}
+
+/* Estilo para los títulos */
+h1.display-4 {
+    font-size: 2.5rem;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.table {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="carrito-java/carrito-java.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
